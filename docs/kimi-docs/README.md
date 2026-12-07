@@ -1,0 +1,72 @@
+# Kimi Code 文档（离线镜像）
+
+> 抓取自 <https://www.kimi.com/code/docs/>，共 57 篇，日期 2026-12-07。目录层级与官网侧边栏一致。
+
+- **Kimi Code**
+  - [产品概览](Kimi%20Code/产品概览.md)
+  - [模型配置](Kimi%20Code/模型配置.md)
+  - [会员权益](Kimi%20Code/会员权益.md)
+  - [最新动态](Kimi%20Code/最新动态.md)
+  - [社区倡议](Kimi%20Code/社区倡议.md)
+  - **帮助与反馈**
+    - [常见问题](Kimi%20Code/帮助与反馈/常见问题.md)
+    - [错误参考](Kimi%20Code/帮助与反馈/错误参考.md)
+    - [联系与反馈](Kimi%20Code/帮助与反馈/联系与反馈.md)
+    - [关于反馈收集](Kimi%20Code/帮助与反馈/关于反馈收集.md)
+- **Kimi Code Desktop**
+  - [快速开始](Kimi%20Code%20Desktop/快速开始.md)
+  - [界面导览](Kimi%20Code%20Desktop/界面导览.md)
+  - **指南**
+    - [项目与会话管理](Kimi%20Code%20Desktop/指南/项目与会话管理.md)
+    - [输入与上下文](Kimi%20Code%20Desktop/指南/输入与上下文.md)
+    - [任务执行与检查](Kimi%20Code%20Desktop/指南/任务执行与检查.md)
+    - [内置浏览器](Kimi%20Code%20Desktop/指南/内置浏览器.md)
+    - [远程控制](Kimi%20Code%20Desktop/指南/远程控制.md)
+    - [设置与扩展](Kimi%20Code%20Desktop/指南/设置与扩展.md)
+  - [常见问题与故障排除](Kimi%20Code%20Desktop/常见问题与故障排除.md)
+  - [变更记录](Kimi%20Code%20Desktop/变更记录.md)
+- **Kimi Code CLI**
+  - [开始使用](Kimi%20Code%20CLI/开始使用.md)
+  - [从 kimi-cli 迁移](Kimi%20Code%20CLI/从%20kimi-cli%20迁移.md)
+  - **指南**
+    - [常见使用案例](Kimi%20Code%20CLI/指南/常见使用案例.md)
+    - [交互与输入](Kimi%20Code%20CLI/指南/交互与输入.md)
+    - [会话与上下文](Kimi%20Code%20CLI/指南/会话与上下文.md)
+    - [Tower 多 Agent 协作（实验）](Kimi%20Code%20CLI/指南/Tower%20多%20Agent%20协作（实验）.md)
+    - [在网页中使用](Kimi%20Code%20CLI/指南/在网页中使用.md)
+    - [远程控制](Kimi%20Code%20CLI/指南/远程控制.md)
+    - [远程环境](Kimi%20Code%20CLI/指南/远程环境.md)
+  - **配置**
+    - [配置文件](Kimi%20Code%20CLI/配置/配置文件.md)
+    - [平台与模型](Kimi%20Code%20CLI/配置/平台与模型.md)
+    - [配置覆盖](Kimi%20Code%20CLI/配置/配置覆盖.md)
+    - [环境变量](Kimi%20Code%20CLI/配置/环境变量.md)
+    - [数据路径](Kimi%20Code%20CLI/配置/数据路径.md)
+    - [组织受管策略](Kimi%20Code%20CLI/配置/组织受管策略.md)
+  - **定制化与集成**
+    - [Model Context Protocol](Kimi%20Code%20CLI/定制化与集成/Model%20Context%20Protocol.md)
+    - [Agent Skills](Kimi%20Code%20CLI/定制化与集成/Agent%20Skills.md)
+    - [Plugins](Kimi%20Code%20CLI/定制化与集成/Plugins.md)
+    - [Agent 与 subagent](Kimi%20Code%20CLI/定制化与集成/Agent%20与%20subagent.md)
+    - [Hooks](Kimi%20Code%20CLI/定制化与集成/Hooks.md)
+    - [自定义主题](Kimi%20Code%20CLI/定制化与集成/自定义主题.md)
+    - [在 IDE 中使用](Kimi%20Code%20CLI/定制化与集成/在%20IDE%20中使用.md)
+    - [与其他 Agent 协作](Kimi%20Code%20CLI/定制化与集成/与其他%20Agent%20协作.md)
+  - **参考手册**
+    - [kimi 命令](Kimi%20Code%20CLI/参考手册/kimi%20命令.md)
+    - [kimi acp 子命令](Kimi%20Code%20CLI/参考手册/kimi%20acp%20子命令.md)
+    - [内置工具](Kimi%20Code%20CLI/参考手册/内置工具.md)
+    - [斜杠命令](Kimi%20Code%20CLI/参考手册/斜杠命令.md)
+    - [键盘快捷键](Kimi%20Code%20CLI/参考手册/键盘快捷键.md)
+  - [变更记录](Kimi%20Code%20CLI/变更记录.md)
+- **Kimi Code for VS Code**
+  - [快速开始](Kimi%20Code%20for%20VS%20Code/快速开始.md)
+  - [核心操作](Kimi%20Code%20for%20VS%20Code/核心操作.md)
+  - [配置](Kimi%20Code%20for%20VS%20Code/配置.md)
+  - [定制化](Kimi%20Code%20for%20VS%20Code/定制化.md)
+- **在更多第三方工具中使用**
+  - [Claude Code](第三方工具/Claude%20Code.md)
+  - [OpenCode](第三方工具/OpenCode.md)
+  - [Codex](第三方工具/Codex.md)
+  - [Hermes Agent](第三方工具/Hermes%20Agent.md)
+- [kimi-coding-docs 项目知识库](kimi-coding-docs%20项目知识库.md)
